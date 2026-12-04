@@ -1,0 +1,139 @@
+/* ==========================================================================
+   Responsive Breakpoints
+   Desktop (>=1140px), Laptop (<=1139px), Tablet (<=960px), Mobile (<=640px)
+   ========================================================================== */
+
+@media (max-width: 1180px) {
+  .desktop-nav {
+    gap: 10px;
+  }
+
+  .nav-link {
+    font-size: 0.77rem;
+  }
+
+  .brand-name {
+    display: none;
+  }
+}
+
+@media (max-width: 1024px) {
+  .desktop-nav,
+  .nav-resume-btn {
+    display: none;
+  }
+
+  .mobile-menu-toggle {
+    display: inline-flex;
+  }
+
+  .brand-name {
+    display: inline;
+  }
+
+  .skills-grid,
+  .certs-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .hero-visual {
+    order: -1;
+  }
+
+  .hero-portrait-card {
+    max-width: 320px;
+  }
+
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 72px 0;
+  }
+
+  .projects-grid,
+  .cards-grid-2,
+  .achievements-grid,
+  .participation-grid,
+  .skills-grid,
+  .certs-grid,
+  .form-row-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline-card-top {
+    flex-direction: column;
+  }
+
+  .timeline-meta-right {
+    justify-content: flex-start;
+  }
+
+  .resume-pdf-iframe {
+    height: 520px;
+  }
+}
+
+@media (max-width: 560px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .hero-section {
+    padding: 40px 0 64px;
+  }
+
+  .hero-cta-group .btn {
+    width: 100%;
+  }
+
+  .about-card,
+  .contact-info-card,
+  .contact-form-card,
+  .resume-preview-card,
+  .timeline-card {
+    padding: 20px;
+  }
+
+  .about-highlights-grid,
+  .mobile-nav-list {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline {
+    padding-left: 26px;
+  }
+
+  .timeline::before {
+    left: 11px;
+  }
+
+  .timeline-marker {
+    left: -26px;
+    width: 24px;
+    height: 24px;
+  }
+
+  .modal-card {
+    padding: 18px;
+  }
+
+  .resume-pdf-iframe {
+    height: 420px;
+  }
+
+  .toast-banner {
+    left: 16px;
+    right: 16px;
+    bottom: 76px;
+  }
+}
